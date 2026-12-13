@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "site": {
+    "name": "Hojin Archive - 사진 포트폴리오",
+    "tagline": "",
+    "bio": "",
+    "email": "",
+    "instagram": "",
+    "website": "",
+    "cover": ""
+  },
+  "giscus": {
+    "repo": "thorjjin/hojin.archive",
+    "repoId": "R_kgDOWNmvfQ",
+    "category": "General",
+    "categoryId": "DIC_kwDOWNmvfc4DNV8w"
+  },
+  "photos": []
+}

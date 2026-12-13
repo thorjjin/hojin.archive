@@ -2,18 +2,18 @@
   "v": 1,
   "site": {
     "name": "Hojin Archive - 사진 포트폴리오",
-    "tagline": "",
-    "bio": "",
-    "email": "",
-    "instagram": "",
+    "tagline": "학생 스냅 작가",
+    "bio": "김호진\n\n학생 사진작가\n📷 Nikon Z5II, iPhone 15 Pro\n\n사진의 모든 저작권은 사진을 촬영한 김호진에게 있습니다.",
+    "email": "thorjjin@naver.com",
+    "instagram": "@hojin.archive",
     "website": "",
     "cover": ""
   },
   "giscus": {
-    "repo": "thorjjin/hojin.archive",
-    "repoId": "R_kgDOWNmvfQ",
-    "category": "General",
-    "categoryId": "DIC_kwDOWNmvfc4DNV8w"
+    "repo": "",
+    "repoId": "",
+    "category": "",
+    "categoryId": ""
   },
   "photos": []
 }
